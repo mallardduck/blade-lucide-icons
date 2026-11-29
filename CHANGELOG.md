@@ -2,7 +2,21 @@
 
 This changelog follows [the Keep a Changelog standard](https://keepachangelog.com).
 
-## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.54...main)
+## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.55...main)
+
+## 2.0.55 - (2026-11-29)
+### Added
+- Added 3 new icon(s): `mail-send`, `stairs-arrow-down-left`, `stairs-arrow-up-right`
+- Added 1 new lab icon(s): `daffodil`
+
+### Changed
+- Modified 1 icon(s)
+- Modified 1 lab icon(s)
+
+### Updates
+- Update Lucide icons to `v1.83.0`
+- Update Lucide lab icons to `v0.19.0`
+
 
 ## 2.0.54 - (2026-11-28)
 ### Added
