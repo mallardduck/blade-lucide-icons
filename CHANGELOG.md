@@ -2,7 +2,19 @@
 
 This changelog follows [the Keep a Changelog standard](https://keepachangelog.com).
 
-## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.55...main)
+## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.56...main)
+
+## 2.0.56 - (2026-12-01)
+### Added
+- Added 24 new icon(s)
+- Added 1 new lab icon(s): `elk`
+
+### Changed
+- Modified 2 icon(s)
+
+### Updates
+- Update Lucide icons to `v1.85.0`
+
 
 ## 2.0.55 - (2026-11-29)
 ### Added
