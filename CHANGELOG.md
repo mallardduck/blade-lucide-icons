@@ -2,7 +2,15 @@
 
 This changelog follows [the Keep a Changelog standard](https://keepachangelog.com).
 
-## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.59...main)
+## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.60...main)
+
+## 2.0.60 - (2026-12-08)
+### Added
+- Added 4 new icon(s): `calendar-rss`, `camcorder-off`, `camcorder`, `image-exclamation-point`
+
+### Updates
+- Update Lucide icons to `v1.89.0`
+
 
 ## 2.0.59 - (2026-12-06)
 ### Changed
