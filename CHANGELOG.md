@@ -2,7 +2,15 @@
 
 This changelog follows [the Keep a Changelog standard](https://keepachangelog.com).
 
-## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.62...main)
+## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.63...main)
+
+## 2.0.63 - (2026-12-14)
+### Added
+- Added 3 new icon(s): `big-wave`, `house-crack-ground`, `volcano`
+
+### Updates
+- Update Lucide lab icons to `v0.24.0`
+
 
 ## 2.0.62 - (2026-12-12)
 ### Changed
