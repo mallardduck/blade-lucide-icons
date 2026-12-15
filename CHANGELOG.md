@@ -2,7 +2,16 @@
 
 This changelog follows [the Keep a Changelog standard](https://keepachangelog.com).
 
-## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.63...main)
+## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.64...main)
+
+## 2.0.64 - (2026-12-15)
+### Added
+- Added 5 new icon(s): `folder-box`, `table-dictionary`, `trowel`, `user-question-mark`, `user-round-question-mark`
+- Added 3 new lab icon(s): `africa`, `americas`, `derrick`
+
+### Updates
+- Update Lucide icons to `v1.92.0`
+
 
 ## 2.0.63 - (2026-12-14)
 ### Added
