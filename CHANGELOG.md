@@ -2,7 +2,15 @@
 
 This changelog follows [the Keep a Changelog standard](https://keepachangelog.com).
 
-## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.65...main)
+## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.66...main)
+
+## 2.0.66 - (2026-12-18)
+### Added
+- Added 1 new icon(s): `leather`
+
+### Updates
+- Update Lucide icons to `v1.94.0`
+
 
 ## 2.0.65 - (2026-12-16)
 ### Added
