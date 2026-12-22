@@ -2,7 +2,15 @@
 
 This changelog follows [the Keep a Changelog standard](https://keepachangelog.com).
 
-## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.66...main)
+## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.67...main)
+
+## 2.0.67 - (2026-12-22)
+### Added
+- Added 1 new icon(s): `egg-crack`
+
+### Updates
+- Update Lucide lab icons to `v0.25.0`
+
 
 ## 2.0.66 - (2026-12-18)
 ### Added
