@@ -2,7 +2,16 @@
 
 This changelog follows [the Keep a Changelog standard](https://keepachangelog.com).
 
-## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.67...main)
+## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.68...main)
+
+## 2.0.68 - (2026-12-23)
+### Added
+- Added 4 new icon(s): `laptop-minimal-off`, `laptop-minimal-x`, `leather-off`, `parallelogram`
+- Added 2 new lab icon(s): `carabiner`, `wifi-outline`
+
+### Updates
+- Update Lucide icons to `v1.95.0`
+
 
 ## 2.0.67 - (2026-12-22)
 ### Added
