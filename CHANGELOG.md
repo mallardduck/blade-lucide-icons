@@ -2,7 +2,15 @@
 
 This changelog follows [the Keep a Changelog standard](https://keepachangelog.com).
 
-## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.68...main)
+## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.69...main)
+
+## 2.0.69 - (2026-12-24)
+### Added
+- Added 1 new icon(s): `search-plus`
+
+### Updates
+- Update Lucide icons to `v1.96.0`
+
 
 ## 2.0.68 - (2026-12-23)
 ### Added
