@@ -2,7 +2,18 @@
 
 This changelog follows [the Keep a Changelog standard](https://keepachangelog.com).
 
-## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.70...main)
+## [Unreleased](https://github.com/mallardduck/blade-lucide-icons/compare/2.0.71...main)
+
+## 2.0.71 - (2027-01-01)
+### Added
+- Added 3 new icon(s): `trash-rotate-ccw`, `users-plus`, `users-round-plus`
+
+### Changed
+- Modified 4 icon(s)
+
+### Updates
+- Update Lucide icons to `v1.98.0`
+
 
 ## 2.0.70 - (2026-12-31)
 ### Added
